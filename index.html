@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ctOS Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-grid"></div>
+
+<header>
+  <h1>ctOS CONTROL PANEL</h1>
+  <p id="statusText">SYSTEM ONLINE</p>
+</header>
+
+<main>
+
+  <div class="card">
+    <h2>CPU</h2>
+    <p id="cpu">12%</p>
+    <button onclick="refreshCPU()">REFRESH</button>
+  </div>
+
+  <div class="card">
+    <h2>NETWORK</h2>
+    <p id="ping">42ms</p>
+    <button onclick="scanNetwork()">SCAN</button>
+  </div>
+
+  <div class="card">
+    <h2>AI STATUS</h2>
+    <p id="ai">READY</p>
+    <button onclick="toggleAI()">RUN</button>
+  </div>
+
+  <div class="card">
+    <h2>CAMERA</h2>
+    <p id="camera">ACTIVE</p>
+    <button onclick="openCamera()">OPEN</button>
+  </div>
+
+</main>
+
+<footer>
+  ctOS Dashboard • Vercel Ready
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
